@@ -16,7 +16,7 @@ giveInfo = input("Type 'yes' or 'no'\n")
 
 #Explains breach
 while giveInfo.lower() == "yes":
-  print("What would you like to learn more about? Enter the lowercase letter of the following options: \n(a) breach details, (b) organization's response, or (c) I would like to hear your reflection.")
+  print("What would you like to learn more about? Enter the lowercase letter of the following options: \n(a) breach details, (b) organization's response,(c) I would like to hear your reflection. or (d) How to protect your own information")
   topic = input()
 
   if topic.lower() == "a":
@@ -27,9 +27,10 @@ while giveInfo.lower() == "yes":
 
   elif topic.lower() == "c":
     break
-
+  elif topic.lower() =="d":
+    print("To protect your information, make sure to store your passwords securely and don't reuse the same password for multiple websites.Use two factor authentication were possible.")
   else:
-    print("Sorry, I didn't catch that. Choose one of the options listed.")
+    print("Choose one of the options listed.")
 
   input("Press enter to continue\n")
 

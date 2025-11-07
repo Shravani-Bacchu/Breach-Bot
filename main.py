@@ -40,8 +40,7 @@ while giveInfo.lower() == "yes":
 
   elif topic.lower() == "e":
     print("Ending the conversation early. Thanks for chatting!")
-    exit()
-
+    break
   else:
     print("Choose one of the options listed.")
 
@@ -74,8 +73,7 @@ while giveInfo.lower() == "yes":
     break
   elif topic.lower() == "e":
     print("Thanks for chatting with me, and I hope you learned something new!")
-    exit()
-
+    break
   else:
     print("Choose one of the options listed.")
 

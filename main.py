@@ -1,6 +1,6 @@
 breachYear = 2019
 
-#Greets user
+# Greets user
 print("Hello! I'm Breach Bot.")
 userName = input("What is your name?\n")
 print("Nice to meet you " + userName)
@@ -12,13 +12,18 @@ try:
 except ValueError:
   print("Please enter a valid year.")
 
-#Introduces breach
+# Introduces breach
 print("Would you like to learn about the Facebook Data Breach?")
 giveInfo = input("Type 'yes' or 'no'\n")
 
-#Explains breach
+# Explains breach
 while giveInfo.lower() == "yes":
-  print("What would you like to learn more about? Enter the lowercase letter of the following options: \n(a) breach details, (b) organization's response,(c) I would like to hear your reflection. or (d) How to protect your own information")
+  print("What would you like to learn more about? Enter the lowercase letter of the following options:")
+  print("(a) breach details")
+  print("(b) organization's response")
+  print("(c) I would like to hear your reflection")
+  print("(d) How to protect your own information")
+  print("(e) Leave the conversation early")
   topic = input()
 
   if topic.lower() == "a":
@@ -29,20 +34,31 @@ while giveInfo.lower() == "yes":
 
   elif topic.lower() == "c":
     break
-  elif topic.lower() =="d":
-    print("To protect your information, make sure to store your passwords securely and don't reuse the same password for multiple websites.Use two factor authentication were possible.")
+
+  elif topic.lower() == "d":
+    print("To protect your information, make sure to store your passwords securely and don't reuse the same password for multiple websites. Use two-factor authentication where possible.")
+
+  elif topic.lower() == "e":
+    print("Ending the conversation early. Thanks for chatting!")
+    exit()
+
   else:
     print("Choose one of the options listed.")
 
   input("Press enter to continue\n")
 
-#Introduces my take
+# Introduces my take
 print("\nI'm excited to share my perspective with you. Are you ready to hear my take?")
 giveInfo = input("Type 'yes' or 'no'\n")
 
-#Shares my take
+# Shares my take
 while giveInfo.lower() == "yes":
-  print("What would you like to learn more about? Enter the lowercase letter of the following options: \n(a) relation to CIA Triad (b) my reaction, (c) my advice, or (d) none.")
+  print("What would you like to learn more about? Enter the lowercase letter of the following options:")
+  print("(a) relation to CIA Triad")
+  print("(b) my reaction")
+  print("(c) my advice")
+  print("(d) none")
+  print("(e) Leave the conversation early")
   topic = input()
 
   if topic.lower() == "a":
@@ -53,14 +69,16 @@ while giveInfo.lower() == "yes":
 
   elif topic.lower() == "c":
     print("I would convince victims to take action by saying personal information can be used to steal their identity. My advice would be to change any accounts that used the same password.")
-
+  
   elif topic.lower() == "d":
     break
+  elif topic.lower() == "e":
+    print("Thanks for chatting with me, and I hope you learned something new!")
+    exit()
 
   else:
-    print("Sorry, I didn't catch that. Choose one of the options listed.")
+    print("Choose one of the options listed.")
 
   input("Press enter to continue\n")
-
-#Chatbot ends conversation
+# Chatbot ends conversation
 print("Thanks for chatting with me, and I hope you learned something new!")

@@ -5,10 +5,12 @@ print("Hello! I'm Breach Bot.")
 userName = input("What is your name?\n")
 print("Nice to meet you " + userName)
 
-#Recounts year of breach
-todaysYear = input("What year is it?\n")
-timePassed = int(todaysYear) - breachYear
-print("Wow! That means it has been " + str(timePassed) + " years since the Facebook data Breach.")
+try:
+  todaysYear = input("What year is it?\n")
+  timePassed = int(todaysYear) - breachYear
+  print("That means it has been " + str(timePassed) + " years since the Facebook data breach.")
+except ValueError:
+  print("Please enter a valid year.")
 
 #Introduces breach
 print("Would you like to learn about the Facebook Data Breach?")
@@ -16,7 +18,7 @@ giveInfo = input("Type 'yes' or 'no'\n")
 
 #Explains breach
 while giveInfo.lower() == "yes":
-  print("What would you like to learn more about? Enter the lowercase letter of the following options: \n(a) breach details, (b) organization's response, or (c) I would like to hear your reflection.")
+  print("What would you like to learn more about? Enter the lowercase letter of the following options: \n(a) breach details, (b) organization's response,(c) I would like to hear your reflection. or (d) How to protect your own information")
   topic = input()
 
   if topic.lower() == "a":
@@ -27,9 +29,10 @@ while giveInfo.lower() == "yes":
 
   elif topic.lower() == "c":
     break
-
+  elif topic.lower() =="d":
+    print("To protect your information, make sure to store your passwords securely and don't reuse the same password for multiple websites.Use two factor authentication were possible.")
   else:
-    print("Sorry, I didn't catch that. Choose one of the options listed.")
+    print("Choose one of the options listed.")
 
   input("Press enter to continue\n")
 
@@ -53,3 +56,11 @@ while giveInfo.lower() == "yes":
 
   elif topic.lower() == "d":
     break
+
+  else:
+    print("Sorry, I didn't catch that. Choose one of the options listed.")
+
+  input("Press enter to continue\n")
+
+#Chatbot ends conversation
+print("Thanks for chatting with me, and I hope you learned something new!")
